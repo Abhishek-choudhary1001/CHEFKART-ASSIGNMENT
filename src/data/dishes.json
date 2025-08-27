@@ -6,7 +6,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -27,12 +27,12 @@
     },
     {
       "id": 2,
-      "name": "Kadhai Paneer 2",
+      "name": "Momos",
       "type": "VEG",
       "mealType": "STARTER",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/1341503586/photo/fried-momos-dumpling.jpg?s=612x612&w=0&k=20&c=puIcxwja_Fp9g6hUu-6CowT6f22RCrpKnH30m5T8Tdo=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -58,7 +58,7 @@
       "mealType": "Some Snack",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -79,18 +79,17 @@
     },
     {
       "id": 4,
-      "name": "Kadhai Paneer 4",
+      "name": "Sweets",
       "type": "VEG",
       "mealType": "DESSERT",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/523041362/photo/indian-sweets.jpg?s=612x612&w=0&k=20&c=scDx9VW5phPYtB0D5Z6KBxvJ96B8VWC2b1Ckgujf7JE=",
       "categoryId": 1,
       "ingredients": [
-        "Paneer",
-        "Capsicum",
-        "Onions",
-        "Spices"
+        "milk",
+        "sugar"
+        
       ],
       "category": {
         "id": 1,
@@ -110,7 +109,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -131,15 +130,15 @@
     },
     {
       "id": 6,
-      "name": "Kadhai Paneer 6",
+      "name": "Mutton Curry",
       "type": "NON_VEG",
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/2191209244/photo/authentic-maharashtrian-cuisine-delicious-mutton-curry-that-many-locals-love-maharashtra-india.jpg?s=612x612&w=0&k=20&c=Fx1Cp-tST8-wzLfizFKTycAm_55tc9xtQ8jBy6AH504=",
       "categoryId": 1,
       "ingredients": [
-        "Paneer",
+        "mutton",
         "Capsicum",
         "Onions",
         "Spices"
@@ -162,7 +161,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -188,7 +187,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -214,7 +213,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -240,7 +239,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -266,7 +265,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -292,7 +291,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -318,7 +317,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -344,7 +343,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -370,7 +369,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -396,7 +395,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -422,7 +421,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -448,7 +447,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -474,7 +473,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -500,7 +499,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -526,7 +525,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -552,7 +551,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -578,7 +577,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -604,7 +603,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -630,7 +629,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -656,7 +655,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -682,7 +681,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -708,7 +707,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -734,7 +733,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
@@ -760,7 +759,7 @@
       "mealType": "MAIN COURSE",
       "dishType": "CURRY",
       "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
-      "image": null,
+      "image": "https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.jpg?s=612x612&w=0&k=20&c=S8uljX2XbtkXPLYyxbxX-y19pTt-iMr_X0JMSviQnT8=",
       "categoryId": 1,
       "ingredients": [
         "Paneer",
