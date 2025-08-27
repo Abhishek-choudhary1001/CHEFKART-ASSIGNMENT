@@ -6,6 +6,19 @@ const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config');
  *
  * @type {import('@react-native/metro-config').MetroConfig}
  */
-const config = {};
+const defaultConfig = getDefaultConfig(__dirname);
 
-module.exports = mergeConfig(getDefaultConfig(__dirname), config);
+const config = {
+  watchFolders: [],
+  // Ignore problematic native build directories
+  resolver: {
+    ...defaultConfig.resolver,
+    blockList: [
+      /android[/\\]\.cxx[/\\].*/,    // Ignore .cxx folder
+      /android[/\\]build[/\\].*/,    // Ignore build folder
+      /ios[/\\]build[/\\].*/,        // Ignore iOS build folder
+    ],
+  },
+};
+
+module.exports = mergeConfig(defaultConfig, config);
