@@ -1,97 +1,96 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Party Dish Selection App
 
-# Getting Started
+A React Native app for selecting dishes for parties, allowing users to search, filter by category, and select dishes.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+---
 
-## Step 1: Start Metro
+## Features
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+- **Search:** Search for dishes by name.
+- **Category Tabs:** Filter dishes by `Starter`, `Main Course`, `Dessert`, `Sides`.
+- **Veg / Non-Veg Toggle:** Filter main course dishes by type.
+- **Selection:** Select multiple dishes and view total selected.
+- **Dish Details Modal:** View dish description, ingredients, and image.
+- **Responsive UI:** Works on small screens and tablets.
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+---
 
-```sh
-# Using npm
-npm start
 
-# OR using Yarn
-yarn start
-```
+## Dataset
 
-## Step 2: Build and run your app
+The app uses `dishes.json` in `src/data/`:
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+- `id`: Unique dish ID
+- `name`: Dish name
+- `type`: `VEG` or `NON_VEG`
+- `mealType`: `STARTER`, `MAIN COURSE`, `DESSERT`, `SIDES`
+- `dishType`: Subtype (e.g., `CURRY`)
+- `description`: Dish description
+- `image`: Image URL (optional)
+- `ingredients`: Array of ingredients
 
-### Android
+> You can modify the dataset to add more dishes or change meal categories.
 
-```sh
-# Using npm
-npm run android
+---
 
-# OR using Yarn
-yarn android
-```
+## Installation
 
-### iOS
+1. Clone the repo:
+   ```bash
+   git clone <repo-url>
+   cd <repo-folder>
+Install dependencies:
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+npm install
+# or
+yarn install
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
 
-```sh
-bundle install
-```
+Run the app:
 
-Then, and every time you update your native dependencies, run:
+npx react-native run-android
+# or
+npx react-native run-ios
 
-```sh
-bundle exec pod install
-```
+Project Structure
+src/
+├── components/
+│   ├── DishCard.tsx
+│   └── Tabs.tsx
+├── data/
+│   └── dishes.json
+├── navigation/
+│   └── AppNavigator.tsx
+└── screens/
+    └── HomeScreen.tsx
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+Usage
 
-```sh
-# Using npm
-npm run ios
+Open the app.
 
-# OR using Yarn
-yarn ios
-```
+Search for dishes using the search bar.
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+Switch tabs to filter by category (Starter, Main Course, Dessert, Sides).
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+Use Veg/Non-Veg toggle to filter main courses.
 
-## Step 3: Modify your app
+Select dishes by tapping on them.
 
-Now that you have successfully run the app, let's make changes!
+Tap “Continue” in the bottom bar to proceed (you can add functionality for the next step).
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+Notes
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+All main functionality works with the dataset provided.
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+To add new dishes or modify categories, update dishes.json.
 
-## Congratulations! :tada:
+The app is designed to be responsive on different screen sizes.
 
-You've successfully run and modified your React Native App. :partying_face:
+License
 
-### Now what?
+MIT License
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
 
-# Troubleshooting
+I can also **make a version with your current dataset pre-filled**, including 1 Starter, 1 Side, 1 Dessert, and the rest Main Course, 1 is non_veg and other are veg ready for testing.  
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Do you want me to do that?
